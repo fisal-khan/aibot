@@ -1,4 +1,4 @@
-markdown==3.7
+markdown==3.9
 mkdocs==1.6.0
 mkdocs-material==9.5.33
 mdx_truly_sane_lists==1.3
